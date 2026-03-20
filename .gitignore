@@ -1,0 +1,26 @@
+# Audio files (large)
+*.wav
+
+# Generated output
+*.srt
+*.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.eggs/
+*.egg-info/
+
+# Environments
+.env
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
